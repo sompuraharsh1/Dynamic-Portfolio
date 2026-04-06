@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/src/output.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+</head>
+<body>
+    <header>
+        <nav class="h-[72px] w-full bg-[#fffffc] flex px-3  shadow-2xl  shadow-black ">
+            <div class="h-full w-[45%] flex items-center">
+
+                <img src="./assets/freepik__talk__81438.jpeg" 
+                class="h-[65px] w-[65px] rounded-full" 
+                alt="">
+                <span class="text-xl italic font-bold underline px-1 text-gray-600">PORTFOLIO GEN</span>
+            </div>
+            <div class="h-full w-full " >
+                <ul class="h-full w-full flex items-center justify-around border-red-600 font-medium text-[17px]">
+                    <li class="hover:border-b-4 hover:scale-105 hover:ease-in-out duration-500 border-blue-500 "><a href="#home">Home</a></li>
+                    <li class="hover:border-b-4 hover:scale-105 hover:ease-in-out duration-500 border-blue-500 "><a href="#services">Services</a></li>
+                    <li class="hover:border-b-4 hover:scale-105 hover:ease-in-out duration-500 border-blue-500 "><a href="#contact">Contact</a></li>
+                    <li class="hover:border-b-4 hover:scale-105 hover:ease-in-out duration-500 border-blue-500 "><a href="#about">About</a></li>
+                    <li id="authBtn" class="hover:border-b-4 hover:scale-105 hover:ease-in-out duration-500 border-blue-500 "><a href="./login.html">Sign Up / Login</a></li>
+                    
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <!-- home page -->
+    <section class="h-[500px] w-full " id="home" >
+        <div class="bg-[#f0efeb] w-full h-full bg-cover">
+            <h1 style="padding-top: 100px;" class="text-center font-bold text-5xl text-[#2f3e46] tracking-widest " data-aos="fade-up" data-aos-duration="100">Design Your Portfolio With Us</h1> <br>
+            <h3 class="text-center font-medium text-[17px] text-gray-700 mt-7 tracking-wide">
+                <b> Build your personal portfolio instantly — without any coding.</b> <br>
+                This platform allows users to easily create a professional portfolio by simply  <br>entering their personal details, skills, education, experience, and project information. <br>You can upload your resume and generate a shareable portfolio link in just a few minutes. <br>
+                After login, you can manage and update your portfolio anytime. Your changes will automatically reflect on your portfolio link.
+            </h3>
+            <button id="createPortfolio" class="bg-cyan-500 mt-12 ml-[40%] h-[60px] w-[250px] p-2 rounded-2xl text-[#feeafa] text-lg font-medium hover:cursor-pointer hover:bg-blue-500 hover:scale-105 hover:ease-in-out shadow-2xl shadow-blue-300 hover:shadow-blue-500 duration-150" >
+                CREATE YOUR PORTFOLIO
+            </button>
+        </div>
+    </section>
+    <!-- services  -->
+    <section class=" w-full bg-[#dcdae2]" id="services" data-aos="fade-up" data-aos-duration="900" data-aos-delay="150" data-aos-easing="ease-in-out" >
+        <h1 class="text-5xl pt-[100px] text-center font-bold text-[#2f3e46] tracking-widest">
+            <span>Our</span> <span>Services</span>
+        </h1>
+        <main>
+            <aside class=" w-full pt-[100px] flex mt-[50px]">
+                <div class="ml-5 w-[55%]" >
+                    <img src="./assets/9681a86dc29ee1b1f3b56031c1df8f3c.jpg" data-aos="fade-up" alt="" class="h-[450px] w-full  rounded-4xl shadow-gray-800 shadow-2xl">
+                </div>
+                <div class="w-[45%]">
+                    <h1 class="text-4xl text-center  underline tracking-wider font-medium" >Portfolio Creation</h1>
+                    <p class="text-center font-medium text-[17px] text-gray-700 p-7  pt-[25px]">Create your personalized portfolio in just a few clicks. <br>
+                        Simply fill out your basic details, skills, education, 
+                         and  projects  and our system automatically generates a professional portfolio page  for you. No coding, no design headaches  just fill and publish!</p>
+                    <h1 class="text-[35px] text-center  underline tracking-wide font-medium pt-[2px]">Resume Upload And Display</h1>
+                    <p class="text-center font-medium text-[17px] text-gray-700 p-7 pt-[25px]">Upload your resume in PDF format and attach it directly to your portfolio. Recruiters and companies can download it directly from your portfolio link. This makes your profile more professional and saves you from sending resumes separately every time.</p>      
+                </div>
+            </aside>
+            <aside class="h-[600px] w-full pt-[100px] flex  mt-[100px]" data-aos="fade-up" data-aos-duration="900" data-aos-delay="150" data-aos-easing="ease-in-out" >
+                <div class="w-[45%]">
+                    <h1 class="text-4xl text-center  underline tracking-wider font-medium">Custom Themes (Coming Soon)</h1>
+                    <p class="text-center font-medium text-[17px] text-gray-700 p-7 pt-[30px]">We’re working on beautiful, customizable templates so that your portfolio truly represents you.
+                        Choose your favorite colors, fonts, and layouts to make your page stand out from the crowd.</p>
+                    <h1 class="text-[35px] text-center  underline tracking-wide font-medium pt-[10px]">Live Editing & Updates</h1>
+                    <p class="text-center font-medium text-[17px] text-gray-700 p-7">Your portfolio is not static — update your skills, experience, or project details anytime you want.
+                        Changes are saved instantly, keeping your online profile always fresh and up to date. Perfect for students and professionals who keep improving!</p> 
+                </div>
+                <div class="mr-5 w-[55%]" >
+                    <img src="./assets/development-with-abstract-background.jpg" alt="" class="h-[420px] w-full  rounded-4xl shadow-gray-800 shadow-2xl">
+                </div>
+            </aside>
+        </main>
+    </section>
+
+    <!-- steps for working -->
+    <section class="py-16 bg-white" id="howitworks">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+      
+          <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">
+            How It Works
+          </h2>
+      
+          <p class="text-gray-600 max-w-2xl mx-auto mb-12" data-aos="fade-up" data-aos-delay="100">
+            My portfolio is built to automatically stay updated. Every project, detail and skill you see here 
+            is dynamic — which means whenever I add new work, the portfolio refreshes automatically.
+          </p>
+      
+          <div class="grid md:grid-cols-3 gap-10 mt-10">
+      
+            <div class="p-6 rounded-xl border shadow-sm" data-aos="zoom-in" data-aos-delay="150">
+              <div class="text-5xl mb-4">⚙️</div>
+              <h3 class="text-xl font-semibold mb-2">Real Data</h3>
+              <p class="text-gray-600">Projects, skills & achievements are stored in structured data — not static HTML.</p>
+            </div>
+      
+            <div class="p-6 rounded-xl border shadow-sm" data-aos="zoom-in" data-aos-delay="250">
+              <div class="text-5xl mb-4">🔁</div>
+              <h3 class="text-xl font-semibold mb-2">Auto Updates</h3>
+              <p class="text-gray-600">Whenever I add new work, the UI updates instantly without changing code.</p>
+            </div>
+      
+            <div class="p-6 rounded-xl border shadow-sm" data-aos="zoom-in" data-aos-delay="350">
+              <div class="text-5xl mb-4">🚀</div>
+              <h3 class="text-xl font-semibold mb-2">Dynamic Experience</h3>
+              <p class="text-gray-600">Everything loads dynamically — making my portfolio scalable & future-proof.</p>
+            </div>
+      
+          </div>
+      
+        </div>
+      </section>
+      
+
+    <!-- about -->
+    <section class="w-full bg-[#dee2ff]" id="about" data-aos="fade-up" data-aos-duration="900" data-aos-delay="150" data-aos-easing="ease-in-out" >
+        <h1 class="text-5xl pt-[100px] text-center font-bold text-[#2f3e46] tracking-widest">About Us</h1>
+        <h3 class="text-2xl pt-[10px] text-center font-bold text-[#2f3e46] tracking-widest">We help you build a clean and modern portfolio instantly.</h3>
+        <aside class="h-[550px] w-full pt-[100px] flex mt-[10px]">
+            <div class="ml-5 w-[55%]" >
+                <img src="https://wallpaperaccess.com/full/3239444.jpg" alt="" class="h-[400px] w-full  rounded-4xl shadow-blue-800/50 shadow-2xl">
+            </div>
+            <div class="w-[45%]">
+                <p class="text-center font-medium text-[17px] text-gray-700 p-7  pt-[60px]">
+                    Portfolio Gen is a smart online portfolio builder that helps you present your skills professionally without writing a single line of code.
+                    Our goal is to make personal branding simple, fast, and accessible for everyone students, job seekers, freelancers, and working professionals.
+                    
+                    With Portfolio Gen, you can create, edit, and manage your online portfolio in minutes. Just enter your details skills, education, experience, and projects and your portfolio link is instantly ready to share with recruiters, HRs, or clients.
+                    We believe every individual deserves a neat, organized, and modern professional identity and we’re here to make it effortless.
+                </p>      
+            </div>
+        </aside>
+    </section>
+    <!-- testimonials -->
+    <section class="py-16 bg-gray-50" id="testimonials">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+      
+          <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">
+            What People Say
+          </h2>
+      
+          <p class="text-gray-600 max-w-2xl mx-auto mb-12" data-aos="fade-up" data-aos-delay="100">
+            Here are a few kind words from people I have worked with — clients, mentors & teammates.
+            Their trust pushes me to build better digital experiences.
+          </p>
+      
+          <div class="grid md:grid-cols-3 gap-10">
+      
+            <div class="p-6 bg-white shadow-sm border rounded-xl" data-aos="zoom-in" data-aos-delay="150">
+              <div class="text-5xl mb-4">⭐</div>
+              <p class="text-gray-600 mb-4">
+                “Very creative & clean work. The UI was modern and professional, and delivered on time!”
+              </p>
+              <h3 class="font-semibold text-lg">— Client from Freelance Project</h3>
+            </div>
+      
+            <div class="p-6 bg-white shadow-sm border rounded-xl" data-aos="zoom-in" data-aos-delay="250">
+              <div class="text-5xl mb-4">💡</div>
+              <p class="text-gray-600 mb-4">
+                “Understands logic very fast. Code quality is neat and reusable. Great problem solving!”
+              </p>
+              <h3 class="font-semibold text-lg">— Senior Developer / Mentor</h3>
+            </div>
+      
+            <div class="p-6 bg-white shadow-sm border rounded-xl" data-aos="zoom-in" data-aos-delay="350">
+              <div class="text-5xl mb-4">🚀</div>
+              <p class="text-gray-600 mb-4">
+                “Highly recommended! Converted ideas into a working UI exactly as we imagined — even better.”
+              </p>
+              <h3 class="font-semibold text-lg">— Startup Founder</h3>
+            </div>
+      
+          </div>
+      
+        </div>
+      </section>
+      
+    <!-- contact / footer -->
+    <footer class="w-full text-center py-10 bg-[#0A0A32]" id="contact" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="150" data-aos-easing="ease-in-out" >
+            <div class="">
+                <div class="flex justify-center">
+                    <!-- <img src="./assets/freepik__talk__81438.jpeg" class="h-[30px] w-[30px] mr-3 rounded-full bg-[#0A0A32]" alt=""> -->
+                    <h1 class="text-xl pt-1 text-white text-center" >PORTFOLIO GEN</h1>
+                </div>
+                <p class="text-[#C7C7D9] pt-2 pl-6 ">Portfolio Gen is a no-code portfolio builder that helps you create 
+                    and share a professional portfolio in minutes.</p>
+            </div>
+            <div class="w-full pt-5 text-center text-[#C7C7D9]">
+                <ul class="flex justify-center gap-5">
+                    <li class="hover:scale-110 hover:ease-in-out duration-150"><a href="#home">Home </a></li>
+                    <li>|</li>
+                    <li class="hover:scale-110 hover:ease-in-out duration-150"><a href="#services">Services </a></li>
+                    <li>|</li>
+                    <li class="hover:scale-110 hover:ease-in-out duration-150"><a href="#about">About </a></li>
+                    <li>|</li>
+                    <li><span id="usernameDisplay" style="color: white; margin-left: 10px; "></span></li>
+                    <li id="authBtn"class="hover:scale-110 hover:ease-in-out duration-150"><a href="./login.html">Login/SignUp</a></li>
+                </ul>
+            </div>
+            <div class="w-full pt-5 text-[#C7C7D9]">
+                <ul class="flex justify-center gap-5">
+                    <li class="hover:scale-110 hover:ease-in-out duration-150 hover:text-blue-800" ><a href="mailto:sompuraharsh1@gmail.com"><i class="fa fa-envelope"></i> sompuraharsh1@gmail.com<a></li>
+                    <li> | </li>
+                    <li class="hover:scale-110 hover:ease-in-out duration-150 hover:text-blue-800"><a href="mailto:farhan14082005@gmail.com"><i class="fa fa-envelope"></i> farhan14082005@gmail.com<a></li>
+                    <li> | </li>
+                    <li class="hover:scale-110 hover:ease-in-out duration-150 hover:text-blue-800"><a href="mailto:panchaldarshil145@gmail.com"><i class="fa fa-envelope"></i> panchaldarshil145@gmail.com<a></li>
+                </ul>
+            </div>
+            <div class="w-full pt-5 text-[#C7C7D9]">
+                <ul class="flex justify-center gap-5">
+                    <li class="hover:scale-120 hover:ease-in-out duration-150">
+                        <a href="   "><i class="fab fa-github" aria-hidden="true" ></i></a>
+                    </li>
+                    <li>|</li>
+                    <li class="hover:scale-120 hover:ease-in-out duration-150">
+                        <a href="https://www.linkedin.com/in/sompuraharsh1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin" aria-hidden="true" ></i></a>
+                    </li>
+                    <li>|</li>
+                    <li class="hover:scale-120 hover:ease-in-out duration-150">
+                       <a href=""> <i class="fab fa-instagram" aria-hidden="true" ></i></a>
+                    </li>
+                    <li>|</li>
+                    <li class="hover:scale-120 hover:ease-in-out duration-150">
+                       <a href=""> <i class="fab fa-facebook" aria-hidden="true" ></i></a>
+                    </li>
+                   
+                </ul>
+            </div>
+    </footer>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="./logic.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+  const authBtn = document.getElementById("authBtn");
+  const username = localStorage.getItem("username");
+
+  if (username) {
+    // If user is logged in
+    authBtn.textContent = ` Hello, ${username} 👋`;
+    authBtn.style.cursor = "default";
+    // 🧩 Add Logout Feature
+    authBtn.addEventListener("click", () => {
+      let confirmLogout = confirm("Do you want to logout?");
+      if (confirmLogout) {
+        localStorage.removeItem("username");
+        localStorage.removeItem("password");
+        alert("Logged out successfully 👋");
+        location.reload(); // refresh page
+      }
+    });
+  } else {
+    // If user not logged in
+    authBtn.textContent = "Signup / Login";
+    authBtn.addEventListener("click", () => {
+      location.assign("./login.html"); // redirect to login page
+    });
+  }
+
+  document.getElementById("createPortfolio").addEventListener("click" , ()=>{
+    if(username){
+        alert("Fill The Form To Create Your PortFolio")
+        location.assign("./form.html")
+    }
+    else{
+        alert("login first")
+    }
+  })
+});
+
+    </script>
+</body>
+</html>

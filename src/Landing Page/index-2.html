@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Portfolio Gen — Landing</title>
+    <link rel="stylesheet" href="/src/output.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white/70 backdrop-blur-sm shadow sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 md:px-6 flex items-center justify-between h-20">
+            <div class="flex items-center gap-3">
+                <img src="./assets/freepik__talk__81438.jpeg" alt="logo" class="h-12 w-12 rounded-full object-cover shadow" />
+                <div>
+                    <div class="text-lg font-extrabold tracking-wider text-slate-700">PORTFOLIO GEN</div>
+                    <div class="text-xs text-slate-400">No-code portfolio builder</div>
+                </div>
+            </div>
+
+            <!-- Nav (desktop) -->
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#home" class="text-slate-700 hover:text-cyan-600 transition">Home</a>
+                <a href="#services" class="text-slate-700 hover:text-cyan-600 transition">Services</a>
+                <a href="#howitworks" class="text-slate-700 hover:text-cyan-600 transition">How it works</a>
+                <a href="#about" class="text-slate-700 hover:text-cyan-600 transition">About</a>
+                <a href="#testimonials" class="text-slate-700 hover:text-cyan-600 transition">Testimonials</a>
+                <a href="./login.html" class="ml-2 px-4 py-2 rounded-full bg-cyan-600 text-white font-medium hover:bg-cyan-500 transition">Sign Up / Login</a>
+            </nav>
+
+            <!-- Mobile menu button -->
+            <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-slate-100">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="md:hidden bg-white border-t hidden">
+            <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-3">
+                <a href="#home" class="block py-2 text-slate-700 hover:text-cyan-600">Home</a>
+                <a href="#services" class="block py-2 text-slate-700 hover:text-cyan-600">Services</a>
+                <a href="#howitworks" class="block py-2 text-slate-700 hover:text-cyan-600">How it works</a>
+                <a href="#about" class="block py-2 text-slate-700 hover:text-cyan-600">About</a>
+                <a href="#testimonials" class="block py-2 text-slate-700 hover:text-cyan-600">Testimonials</a>
+                <a href="./login.html" class="block mt-2 px-4 py-2 rounded-full bg-cyan-600 text-white text-center font-medium">Sign Up / Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="bg-gradient-to-b from-[#f7fbfd] to-[#f0efeb]">
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-28 text-center">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-slate-800 leading-tight" data-aos="fade-up">Design Your Portfolio With Us</h1>
+            <p class="mt-6 text-slate-600 max-w-3xl mx-auto text-sm md:text-base" data-aos="fade-up" data-aos-delay="100">
+                Build your personal portfolio instantly — without any coding. Enter your details, add projects, upload a resume and get a shareable link.
+                Manage and update anytime — changes reflect instantly.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="./login.html" class="inline-flex items-center gap-3 px-6 py-3 rounded-2xl bg-cyan-600 text-white font-semibold shadow-lg hover:scale-105 transform transition" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fa fa-rocket"></i> Create Your Portfolio
+                </a>
+                <a href="#howitworks" class="text-cyan-600 hover:underline" data-aos="fade-up" data-aos-delay="250">How it works</a>
+            </div>
+            <div class="mt-10">
+                <img src="./assets/9681a86dc29ee1b1f3b56031c1df8f3c.jpg" alt="preview" class="mx-auto rounded-xl shadow-2xl w-full max-w-3xl object-cover" data-aos="fade-up" data-aos-delay="300">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-16 bg-[#f8fafc]">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-800" data-aos="fade-up">Our Services</h2>
+            <p class="mt-3 text-center text-slate-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="80">
+                Everything you need to create a modern, professional portfolio quickly.
+            </p>
+
+            <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3 mt-12">
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transform hover:-translate-y-1 transition" data-aos="fade-up" data-aos-delay="120">
+                    <img src="./assets/development-with-abstract-background.jpg" alt="" class="h-40 w-full object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Portfolio Creation</h3>
+                    <p class="text-slate-600 text-sm">Create your personalized portfolio in minutes — no code, clean layout and download-ready resume attachment.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transform hover:-translate-y-1 transition" data-aos="fade-up" data-aos-delay="180">
+                    <img src="./assets/illustration_resume.jpg" alt="" class="h-40 w-full object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Resume Upload & Display</h3>
+                    <p class="text-slate-600 text-sm">Upload a PDF resume and attach it to your portfolio so recruiters can download it directly.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transform hover:-translate-y-1 transition" data-aos="fade-up" data-aos-delay="240">
+                    <img src="./assets/custom-themes.jpg" alt="" class="h-40 w-full object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Custom Themes (Coming Soon)</h3>
+                    <p class="text-slate-600 text-sm">Soon you'll be able to pick colors, fonts and layouts — or create your own theme.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transform hover:-translate-y-1 transition" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-4xl mb-3">🔁</div>
+                    <h3 class="text-xl font-semibold mb-2">Live Editing & Updates</h3>
+                    <p class="text-slate-600 text-sm">Update skills, projects or experience anytime. Changes are saved and published instantly.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transform hover:-translate-y-1 transition" data-aos="fade-up" data-aos-delay="360">
+                    <div class="text-4xl mb-3">⚙️</div>
+                    <h3 class="text-xl font-semibold mb-2">Structured Data</h3>
+                    <p class="text-slate-600 text-sm">Portfolio data is stored in structured form, making the site scalable and easy to integrate with other tools.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transform hover:-translate-y-1 transition" data-aos="fade-up" data-aos-delay="420">
+                    <div class="text-4xl mb-3">🚀</div>
+                    <h3 class="text-xl font-semibold mb-2">Shareable Link</h3>
+                    <p class="text-slate-600 text-sm">Publish your portfolio with one click and share a clean professional link with anyone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="howitworks" class="py-16">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold" data-aos="fade-up">How It Works</h2>
+            <p class="mt-4 text-slate-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="80">
+                Built to be dynamic — add projects and details and your portfolio updates automatically.
+            </p>
+
+            <div class="grid gap-6 md:grid-cols-3 mt-10">
+                <div class="p-6 bg-white rounded-xl shadow" data-aos="zoom-in" data-aos-delay="120">
+                    <div class="text-4xl mb-3">⚙️</div>
+                    <h3 class="font-semibold mb-2">Real Data</h3>
+                    <p class="text-slate-600 text-sm">Projects, skills & achievements are stored in structured data — not static HTML.</p>
+                </div>
+
+                <div class="p-6 bg-white rounded-xl shadow" data-aos="zoom-in" data-aos-delay="180">
+                    <div class="text-4xl mb-3">🔁</div>
+                    <h3 class="font-semibold mb-2">Auto Updates</h3>
+                    <p class="text-slate-600 text-sm">When you add new work, the UI updates instantly without changing code.</p>
+                </div>
+
+                <div class="p-6 bg-white rounded-xl shadow" data-aos="zoom-in" data-aos-delay="240">
+                    <div class="text-4xl mb-3">🚀</div>
+                    <h3 class="font-semibold mb-2">Dynamic Experience</h3>
+                    <p class="text-slate-600 text-sm">Everything loads dynamically — making the portfolio scalable & future-proof.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16 bg-[#eef2ff]">
+        <div class="max-w-6xl mx-auto px-6 grid gap-8 md:grid-cols-2 items-center">
+            <div data-aos="fade-right">
+                <img src="https://wallpaperaccess.com/full/3239444.jpg" alt="about" class="rounded-xl shadow-lg w-full object-cover h-80">
+            </div>
+            <div data-aos="fade-left">
+                <h3 class="text-2xl font-bold mb-3">About Us</h3>
+                <p class="text-slate-600">
+                    Portfolio Gen is a smart online portfolio builder that helps you present your skills professionally without writing a single line of code.
+                    Create, edit and manage your online portfolio in minutes — ready to share with recruiters or clients.
+                </p>
+                <ul class="mt-4 space-y-2 text-slate-600">
+                    <li>• Fast & no-code setup</li>
+                    <li>• Resume upload & downloadable PDF</li>
+                    <li>• Live updates & shareable link</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold" data-aos="fade-up">What People Say</h2>
+            <p class="mt-3 text-slate-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="80">Kind words from clients & collaborators.</p>
+
+            <div class="mt-8 grid gap-6 md:grid-cols-3">
+                <div class="p-6 bg-white rounded-xl shadow" data-aos="zoom-in" data-aos-delay="120">
+                    <div class="text-3xl mb-3">⭐</div>
+                    <p class="text-slate-600">“Very creative & clean work. The UI was modern and professional, and delivered on time!”</p>
+                    <div class="mt-4 font-semibold">— Client</div>
+                </div>
+
+                <div class="p-6 bg-white rounded-xl shadow" data-aos="zoom-in" data-aos-delay="180">
+                    <div class="text-3xl mb-3">💡</div>
+                    <p class="text-slate-600">“Code quality is neat and reusable. Great problem solving!”</p>
+                    <div class="mt-4 font-semibold">— Mentor</div>
+                </div>
+
+                <div class="p-6 bg-white rounded-xl shadow" data-aos="zoom-in" data-aos-delay="240">
+                    <div class="text-3xl mb-3">🚀</div>
+                    <p class="text-slate-600">“Converted ideas into a working UI exactly as we imagined — even better.”</p>
+                    <div class="mt-4 font-semibold">— Founder</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#07072a] text-[#C7C7D9]">
+        <div class="max-w-6xl mx-auto px-6 py-10 grid gap-6 md:grid-cols-3">
+            <div>
+                <div class="flex items-center gap-3">
+                    <img src="./assets/freepik__talk__81438.jpeg" alt="logo" class="h-10 w-10 rounded-full object-cover" />
+                    <div>
+                        <div class="text-white font-bold">PORTFOLIO GEN</div>
+                        <div class="text-xs">No-code portfolio builder</div>
+                    </div>
+                </div>
+                <p class="mt-3 text-sm">Create and share a professional portfolio in minutes.</p>
+            </div>
+
+            <div class="flex flex-col">
+                <div class="font-semibold mb-2">Quick links</div>
+                <div class="flex flex-col gap-2">
+                    <a href="#home" class="hover:text-white">Home</a>
+                    <a href="#services" class="hover:text-white">Services</a>
+                    <a href="#about" class="hover:text-white">About</a>
+                    <a href="./login.html" class="hover:text-white">Login / SignUp</a>
+                </div>
+            </div>
+
+            <div>
+                <div class="font-semibold mb-2">Contact</div>
+                <div class="text-sm">
+                    <a class="hover:text-white block" href="mailto:sompuraharsh1@gmail.com"><i class="fa fa-envelope mr-2"></i> sompuraharsh1@gmail.com</a>
+                    <a class="hover:text-white block" href="mailto:farhan14082005@gmail.com"><i class="fa fa-envelope mr-2"></i> farhan14082005@gmail.com</a>
+                    <a class="hover:text-white block" href="mailto:panchaldarshil145@gmail.com"><i class="fa fa-envelope mr-2"></i> panchaldarshil145@gmail.com</a>
+
+                    <div class="flex items-center gap-4 mt-4">
+                        <a class="hover:text-white" href="https://github.com/sompuraharsh1" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
+                        <a class="hover:text-white" href="https://www.linkedin.com/in/sompuraharsh1" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
+                        <a class="hover:text-white" href="#" aria-label="Instagram"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a class="hover:text-white" href="#" aria-label="Facebook"><i class="fab fa-facebook fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-white/10 py-4 text-center text-xs">
+            © <span id="year"></span> Portfolio Gen — All rights reserved
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn?.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        mobileMenu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        }));
+
+        // year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/src/output.css">
+</head>
+<body>
+    <div class="max-w-2xl mx-auto bg-[#0b1533] text-white p-8 mt-12 rounded-2xl shadow-xl">
+        <h2 class="text-2xl font-bold text-center text-[#5af4c1] mb-6">
+          Create Your Portfolio
+        </h2>
+      
+        <form id="portfolioForm" class="space-y-6" enctype="multipart/form-data">
+          <!-- Username -->
+          <div>
+            <label class="block mb-2 text-sm font-semibold">Username</label>
+            <input id="username" type="text" placeholder="Enter your name" required
+              class="w-full p-3 rounded-lg bg-[#1a2a4a] focus:outline-none focus:ring-2 focus:ring-[#5af4c1]" />
+          </div>
+      
+          <!-- GitHub -->
+          <div>
+            <label class="block mb-2 text-sm font-semibold">GitHub Profile</label>
+            <input id="github" type="url" placeholder="https://github.com/yourusername" required
+              class="w-full p-3 rounded-lg bg-[#1a2a4a] focus:outline-none focus:ring-2 focus:ring-[#5af4c1]" />
+          </div>
+      
+          <!-- LinkedIn -->
+          <div>
+            <label class="block mb-2 text-sm font-semibold">LinkedIn Profile</label>
+            <input id="linkedin" type="url" placeholder="https://linkedin.com/in/yourprofile" required
+              class="w-full p-3 rounded-lg bg-[#1a2a4a] focus:outline-none focus:ring-2 focus:ring-[#5af4c1]" />
+          </div>
+      
+          <!-- Instagram -->
+          <div>
+            <label class="block mb-2 text-sm font-semibold">Instagram Handle</label>
+            <input id="instagram" type="url" placeholder="https://instagram.com/yourhandle"
+              class="w-full p-3 rounded-lg bg-[#1a2a4a] focus:outline-none focus:ring-2 focus:ring-[#5af4c1]" />
+          </div>
+      
+          <!-- About -->
+          <div>
+            <label class="block mb-2 text-sm font-semibold">About You</label>
+            <textarea id="about" rows="4" placeholder="Write something about yourself..." required
+              class="w-full p-3 rounded-lg bg-[#1a2a4a] focus:outline-none focus:ring-2 focus:ring-[#5af4c1] resize-none"></textarea>
+          </div>
+      
+          <!-- Profile Photo -->
+          <div>
+            <label class="block mb-2 text-sm font-semibold">Profile Img Link</label>
+            <input id="profilePhoto" type="url" placeholder="https://profilephoto/link"
+              class="w-full p-3 rounded-lg bg-[#1a2a4a] focus:outline-none focus:ring-2 focus:ring-[#5af4c1]" />
+          </div>
+          
+          <!-- Resume -->
+          <div>
+            <label class="block mb-2 text-sm font-semibold">Upload Resume (PDF)</label>
+            <input id="resumeFile" type="file" accept=".pdf" required
+              class="w-full bg-[#1a2a4a] text-sm p-2 rounded-lg file:bg-[#5af4c1] file:text-[#0b1533] file:font-semibold file:px-4 file:py-2 file:rounded-md file:border-0" />
+          </div>
+      
+          <!-- Submit -->
+          <button type="submit"
+            class="w-full bg-[#5af4c1] text-[#0b1533] font-semibold py-3 rounded-lg hover:scale-105 transition-all duration-300">
+            Save Portfolio Details
+          </button>
+        </form>
+      </div>
+      <script>
+        document.getElementById("portfolioForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  const data = {
+    username: document.getElementById("username").value,
+    github: document.getElementById("github").value,
+    linkedin: document.getElementById("linkedin").value,
+    instagram: document.getElementById("instagram").value,
+    about: document.getElementById("about").value,
+    profilePhoto: document.getElementById("profilePhoto").value,
+  };
+
+  const resume = document.getElementById("resumeFile").files[0];
+
+  // Save resume file name
+  if (resume) {
+    localStorage.setItem("resumeFileName", resume.name);
+  }
+
+  // Store portfolio data separately (so username/password remain)
+  localStorage.setItem("portfolioData", JSON.stringify(data));
+
+  alert("Portfolio details saved successfully ✅");
+  location.assign("./portfolio.html"); // Redirect to portfolio page
+});
+
+      </script>
+</body>
+</html>
